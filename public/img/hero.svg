@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" role="img" aria-label="Ilustrasi pemilihan pelajar">
+  <defs>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6fbf8"/><stop offset="1" stop-color="#cfe6da"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d983"/><stop offset="1" stop-color="#c9a227"/></linearGradient>
+  </defs>
+  <ellipse cx="240" cy="388" rx="190" ry="18" fill="#000" opacity=".18"/>
+  <circle cx="240" cy="190" r="170" fill="#ffffff" opacity=".06"/>
+  <circle cx="240" cy="190" r="125" fill="none" stroke="#e8cd6e" stroke-opacity=".45" stroke-width="2" stroke-dasharray="3 9"/>
+  <!-- surat suara melayang -->
+  <g transform="rotate(-7 240 110)">
+    <rect x="190" y="38" width="100" height="128" rx="10" fill="#fff"/>
+    <rect x="190" y="38" width="100" height="22" rx="10" fill="url(#gold)"/>
+    <rect x="204" y="72" width="40" height="7" rx="3.5" fill="#cfe6da"/><rect x="204" y="88" width="62" height="7" rx="3.5" fill="#cfe6da"/><rect x="204" y="104" width="52" height="7" rx="3.5" fill="#cfe6da"/>
+    <circle cx="258" cy="138" r="17" fill="#1c7a56"/>
+    <path d="m249 138 7 7 12-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- kotak suara -->
+  <path d="M110 214h260l22 150a12 12 0 0 1-12 14H100a12 12 0 0 1-12-14z" fill="url(#box)"/>
+  <rect x="96" y="196" width="288" height="28" rx="10" fill="#14573f"/>
+  <rect x="190" y="204" width="100" height="10" rx="5" fill="#06241a"/>
+  <rect x="150" y="262" width="180" height="64" rx="12" fill="#14573f"/>
+  <text x="240" y="303" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="30" letter-spacing="6" fill="#e8cd6e">SUARA</text>
+  <path d="M150 340h180" stroke="#c9a227" stroke-width="3" stroke-linecap="round"/>
+  <!-- siswa -->
+  <g>
+    <circle cx="62" cy="266" r="20" fill="#f2c9a0"/><path d="M42 262c0-14 10-22 22-20 8 1 14 6 14 14-8-6-20-8-36 6z" fill="#06241a"/>
+    <path d="M30 372c0-34 14-58 34-58s34 24 34 58z" fill="#e8cd6e"/><path d="M54 316l10 16 10-16z" fill="#fff"/>
+    <circle cx="418" cy="270" r="20" fill="#e5b98f"/><path d="M398 268c2-14 12-22 22-20 10 2 17 10 16 22-8-8-22-8-38-2z" fill="#06241a"/>
+    <path d="M386 372c0-34 14-58 34-58s34 24 34 58z" fill="#2a9a6c"/><path d="M410 318l10 16 10-16z" fill="#fff"/>
+  </g>
+  <g fill="#e8cd6e"><path d="m66 120 4 9 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z"/><path d="m410 96 3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z" opacity=".8"/><circle cx="120" cy="60" r="4"/><circle cx="380" cy="150" r="3"/><circle cx="440" cy="200" r="5" opacity=".6"/></g>
+</svg>

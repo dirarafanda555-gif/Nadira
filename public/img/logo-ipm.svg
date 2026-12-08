@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Logo IPM (placeholder)">
+  <circle cx="60" cy="60" r="56" fill="#0e4533"/>
+  <circle cx="60" cy="60" r="50" fill="none" stroke="#c9a227" stroke-width="3"/>
+  <path d="M60 22 78 30v22c0 14-8 25-18 30-10-5-18-16-18-30V30z" fill="#fbfaf5"/>
+  <path d="M60 30 70 34v17c0 9-4 16-10 20-6-4-10-11-10-20V34z" fill="#14573f"/>
+  <text x="60" y="100" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="17" fill="#e8cd6e" letter-spacing="3">IPM</text>
+</svg>
